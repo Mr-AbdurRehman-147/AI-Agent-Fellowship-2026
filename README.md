@@ -189,7 +189,7 @@ https://github.com/Mr-AbdurRehman-147
 
 🌍 **Portfolio**
 
-https://mrabdurrehman.lovable.app/
+https://mrabdurrehmanu.lovable.app/
 
 ---
 
