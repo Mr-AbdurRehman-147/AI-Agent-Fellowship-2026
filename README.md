@@ -21,8 +21,6 @@ My long-term goal is to become an AI Engineer specializing in Agentic AI and LLM
 - 🟢 Node.js
 - 🐍 Python
 - 🗄️ Supabase & PostgreSQL
-- ☁️ Cloud Deployment
-
 ---
 
 ## 💻 Technical Skills
@@ -34,7 +32,6 @@ My long-term goal is to become an AI Engineer specializing in Agentic AI and LLM
 - C++
 - Java
 - HTML5
-- CSS3
 - SQL
 
 ### Frontend
@@ -75,7 +72,7 @@ My long-term goal is to become an AI Engineer specializing in Agentic AI and LLM
 - VS Code
 - Jupyter Notebook
 - Power BI
-- Postman
+- supabase
 - Microsoft Office
 
 ---
@@ -92,7 +89,7 @@ A full-stack inventory management system with product, customer, supplier, and s
 ### 📰 AI News Agent *(In Progress)*
 An AI-powered news agent that searches trusted sources, summarizes news using LLMs, and delivers updates through WhatsApp using intelligent automation.
 
-**Tech Stack:** Python, LangChain, LLMs, n8n, Search APIs
+**Tech Stack:** LLMs, n8n, Search APIs
 
 ---
 
